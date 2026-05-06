@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio — Alexander Miguel Calle Yavi</title>
+<style>
+  :root {
+    --dark-blue: #1B3A6B;
+    --accent: #2E86C1;
+    --light-bg: #EAF4FB;
+    --gray: #555;
+    --light-gray: #F2F4F6;
+    --white: #fff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: var(--gray); background: #f5f7fa; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--dark-blue) 0%, #2c5282 100%);
+    color: white;
+    text-align: center;
+    padding: 60px 20px 40px;
+  }
+  .hero h1 { font-size: 2.4rem; letter-spacing: 2px; margin-bottom: 10px; }
+  .hero p { font-size: 1rem; color: #a9cce3; letter-spacing: 1px; }
+
+  /* CONTACT BAR */
+  .contact-bar {
+    background: var(--light-bg);
+    border-bottom: 3px solid var(--accent);
+    padding: 18px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--dark-blue);
+  }
+  .contact-bar a { color: var(--accent); text-decoration: none; margin: 0 8px; font-weight: 600; }
+  .contact-bar a:hover { text-decoration: underline; }
+  .contact-bar span { margin: 0 6px; color: #aaa; }
+
+  /* LAYOUT */
+  .container { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+  .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+
+  /* SECTION */
+  .section { margin-bottom: 36px; }
+  .section-title {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--dark-blue);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+  }
+
+  /* SKILLS GRID */
+  .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .skill-tag {
+    background: var(--light-bg);
+    border: 1px solid #c3dff4;
+    border-radius: 6px;
+    text-align: center;
+    padding: 10px 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--dark-blue);
+  }
+
+  /* TIMELINE */
+  .timeline-item { display: flex; gap: 14px; margin-bottom: 18px; }
+  .timeline-year {
+    min-width: 52px;
+    font-weight: 800;
+    color: var(--accent);
+    font-size: 0.9rem;
+    padding-top: 2px;
+  }
+  .timeline-content {}
+  .timeline-content strong { color: var(--dark-blue); display: block; font-size: 0.95rem; }
+  .timeline-content span { font-size: 0.82rem; color: #888; }
+
+  /* EXPERIENCE */
+  .exp-card {
+    background: white;
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .exp-card h3 { color: var(--dark-blue); font-size: 1rem; margin-bottom: 4px; }
+  .exp-card .date { font-size: 0.82rem; color: #888; margin-bottom: 8px; }
+  .exp-card p { font-size: 0.88rem; line-height: 1.6; }
+
+  /* IDIOMAS */
+  .lang-tag {
+    display: inline-block;
+    background: var(--light-bg);
+    border: 1px solid #c3dff4;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-size: 0.9rem;
+    color: var(--dark-blue);
+    font-weight: 600;
+    margin-right: 8px;
+    margin-bottom: 8px;
+  }
+
+  /* COURSES LIST */
+  .course-item { padding: 6px 0; border-bottom: 1px solid #eee; }
+  .course-item:last-child { border-bottom: none; }
+  .course-item .year { color: var(--accent); font-weight: 700; font-size: 0.82rem; }
+  .course-item .name { font-size: 0.88rem; color: var(--dark-blue); }
+  .course-item .inst { font-size: 0.8rem; color: #999; }
+
+  /* WEB LINK */
+  .web-link-box {
+    background: var(--dark-blue);
+    border-radius: 10px;
+    padding: 24px 28px;
+    text-align: center;
+    margin-top: 30px;
+  }
+  .web-link-box p { color: #a9cce3; font-size: 0.9rem; margin-bottom: 12px; }
+  .web-link-box a {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 12px 32px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: background 0.2s;
+  }
+  .web-link-box a:hover { background: #1a6fa0; }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark-blue);
+    color: #a9cce3;
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 18px;
+    margin-top: 50px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>ALEXANDER MIGUEL CALLE YAVI</h1>
+  <p>Técnico Superior en Sistemas Informáticos &nbsp;|&nbsp; Abogado &nbsp;|&nbsp; Programador</p>
+</div>
+
+<div class="contact-bar">
+  📍 Oruro, Bolivia &nbsp;<span>|</span>&nbsp;
+  📞 +591 75709928 / +591 72460027 &nbsp;<span>|</span>&nbsp;
+  ✉ <a href="mailto:Calleyavi7@gmail.com">Calleyavi7@gmail.com</a>
+  <br style="margin-top:6px">
+  <a href="http://www.linkedin.com/in/alexander-miguel-calle-yavi-4b116a207" target="_blank">LinkedIn</a>
+  <a href="https://twitter.com/CalleYavi?s=09" target="_blank">Twitter</a>
+  <a href="https://join.skype.com/invite/nslbeiX9pOkQ" target="_blank">Skype</a>
+</div>
+
+<div class="container">
+  <div class="grid">
+
+    <!-- LEFT COLUMN -->
+    <div>
+
+      <div class="section">
+        <div class="section-title">Perfil</div>
+        <p style="font-size:0.9rem;line-height:1.7">
+          Soy Alexander, profesional en Sistemas Informáticos, en búsqueda de un empleo en el rubro que más me apasiona. Busco una oportunidad para desenvolverme y demostrar todas mis habilidades para comenzar una nueva etapa profesional en mi vida.
+        </p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Habilidades Técnicas</div>
+        <div class="skills-grid">
+          <div class="skill-tag">Excel</div>
+          <div class="skill-tag">Java</div>
+          <div class="skill-tag">Word</div>
+          <div class="skill-tag">Photoshop</div>
+          <div class="skill-tag">SQL</div>
+          <div class="skill-tag">PHP</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Idiomas</div>
+        <span class="lang-tag">Español</span>
+        <span class="lang-tag">Aymara</span>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Educación</div>
+        <div class="timeline-item">
+          <div class="timeline-year">2017</div>
+          <div class="timeline-content">
+            <strong>Bachiller en Humanidades</strong>
+            <span>U.E. Marcos Beltrán Ávila — Oruro</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2021</div>
+          <div class="timeline-content">
+            <strong>Técnico Superior en Sistemas Informáticos</strong>
+            <span>Instituto Técnico Superior de Comercio — Oruro</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2022</div>
+          <div class="timeline-content">
+            <strong>Diplomado en Educación Superior</strong>
+            <span>Universidad Pública del Alto — UPEA</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2023</div>
+          <div class="timeline-content">
+            <strong>Abogado</strong>
+            <span>Facultad de Derecho — U.T.O., Oruro</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div>
+
+      <div class="section">
+        <div class="section-title">Experiencia Profesional</div>
+
+        <div class="exp-card">
+          <h3>Centro PROSALUD Oruro — USAID</h3>
+          <div class="date">Asistente de Registro y Validación de Datos &nbsp;|&nbsp; 05/01/2022 – 30/06/2022 &nbsp;|&nbsp; Oruro, Bolivia</div>
+          <p>Registro y validación de datos, administración de bases de datos, apoyo en el área de Sistemas, asistencia y soporte informático, manejo y cableado de redes.</p>
+        </div>
+
+        <div class="exp-card">
+          <h3>Gobierno Autónomo Departamental de Oruro</h3>
+          <div class="date">Pasante en Tecnología de la Información &nbsp;|&nbsp; 02/12/2019 – 12/06/2020 &nbsp;|&nbsp; Oruro, Bolivia</div>
+          <p>Mantenimiento preventivo y correctivo de equipos informáticos, configuración y cableado de redes, actualización de software, reparación y reemplazo de piezas o dispositivos.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Cursos y Actualizaciones</div>
+        <div class="course-item"><span class="year">2019</span> <span class="name">Seminario Habilidades Blandas</span> <span class="inst">— Universidad Técnica de Oruro</span></div>
+        <div class="course-item"><span class="year">2019</span> <span class="name">Seminario Liderazgo y Negociación</span> <span class="inst">— Grupo Avantti Manageriale</span></div>
+        <div class="course-item"><span class="year">2019</span> <span class="name">Taller Liderazgo Ontológico</span> <span class="inst">— Escuela de Liderazgo y Desarrollo Humano</span></div>
+        <div class="course-item"><span class="year">2019</span> <span class="name">Seminario en Materia Penal</span> <span class="inst">— Universidad Técnica de Oruro</span></div>
+        <div class="course-item"><span class="year">2019</span> <span class="name">1º Simposio de Derecho Internacional Privado</span> <span class="inst">— U.T.O.</span></div>
+        <div class="course-item"><span class="year">2021</span> <span class="name">Curso Desarrollo Web con Java</span> <span class="inst">— UNIOR, Oruro</span></div>
+        <div class="course-item"><span class="year">2021</span> <span class="name">Seminario Preceptos Constitucionales del Sumaq Qamaña</span> <span class="inst">— U.T.O.</span></div>
+        <div class="course-item"><span class="year">2021</span> <span class="name">Curso Mantenimiento y Reparación de Computadoras</span> <span class="inst">— Instituto CATEC</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Curso Desarrollo Web con PHP y MySQL</span> <span class="inst">— UCATEC, Cbba.</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Congreso Intl. de Derecho — Proceso Penal (Acción Privada)</span> <span class="inst">— CONALAB/OLADEC</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Congreso Intl. de Derecho — Argumentación e Interpretación Jurídica</span> <span class="inst">— CONALAB/OLADEC</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Congreso Intl. de Derecho — Recursos en Materia Civil</span> <span class="inst">— CONALAB/OLADEC</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Congreso Intl. de Derecho — El Feminicidio en América Latina</span> <span class="inst">— CONALAB/OLADEC</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Procesos Contenciosos y Contencioso Administrativo</span> <span class="inst">— Escuela de Jueces del Estado</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Jornadas de Cultura Constitucional: Literatura, DDHH, Arte y Cine</span> <span class="inst">— TCP, Sucre</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">IV Congreso de Derecho Procesal Constitucional</span> <span class="inst">— TCP, Santa Cruz</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">DS 0181 — Administración de Bienes y Servicios</span> <span class="inst">— Univ. Nacional Siglo XX</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Ley 1178 — SAFCO</span> <span class="inst">— Univ. Nacional Siglo XX</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Ley 2027 — Estatuto del Funcionario Público</span> <span class="inst">— Univ. Nacional Siglo XX</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Ley 031 — Marco de Autonomías y Descentralización</span> <span class="inst">— Univ. Nacional Siglo XX</span></div>
+        <div class="course-item"><span class="year">2022</span> <span class="name">Políticas Públicas en el Estado Plurinacional de Bolivia</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- WEB LINK BOX -->
+  <div class="web-link-box">
+    <p>🌐 Visita mi portafolio completo en línea</p>
+    <a href="https://alexander-calle-portfolio.netlify.app" target="_blank">alexander-calle-portfolio.netlify.app</a>
+  </div>
+
+</div>
+
+<footer>
+  Alexander Miguel Calle Yavi &nbsp;|&nbsp; Afiliado S.I.B. R.N.T.: 970126 &nbsp;|&nbsp; Oruro, Bolivia &nbsp;|&nbsp; 2026
+</footer>
+
+</body>
+</html>
